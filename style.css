@@ -1,0 +1,274 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f1f5f9;
+  color: #1e293b;
+  line-height: 1.5;
+}
+
+/* Cabeçalho em banner */
+.banner {
+  background-color: #166534;
+  color: #ffffff;
+  padding: 28px 20px 56px;
+}
+
+.banner-conteudo {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.banner-topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.marca {
+  font-weight: bold;
+  font-size: 1rem;
+  color: #fef08a;
+}
+
+.btn-tema {
+  background-color: rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.btn-tema:hover {
+  background-color: rgba(255, 255, 255, 0.25);
+}
+
+.banner h1 {
+  font-size: 2rem;
+  margin-bottom: 6px;
+}
+
+.banner p {
+  color: #dcfce7;
+  font-size: 1rem;
+}
+
+/* Área de identificação do aluno */
+.area-autor {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: 16px;
+  background-color: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  padding: 7px 14px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  color: #dcfce7;
+}
+
+.area-autor strong {
+  color: #fef08a;
+}
+
+/* Container principal */
+.container {
+  max-width: 980px;
+  margin: -32px auto 40px;
+  padding: 0 20px;
+}
+
+/* Caixa de pesquisa e filtros */
+.painel-busca {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  margin-bottom: 24px;
+}
+
+#campo-pesquisa {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 1rem;
+  border: 2px solid #cbd5e1;
+  border-radius: 8px;
+  background-color: #f8fafc;
+  color: #1e293b;
+  outline: none;
+}
+
+#campo-pesquisa:focus {
+  border-color: #166534;
+  background-color: #ffffff;
+}
+
+.barra-filtros {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.botoes-serie {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.btn-filtro {
+  background-color: #f1f5f9;
+  color: #334155;
+  border: 1px solid #cbd5e1;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-filtro:hover {
+  background-color: #e2e8f0;
+}
+
+.btn-filtro.ativo {
+  background-color: #166534;
+  color: #ffffff;
+  border-color: #166534;
+}
+
+.contador {
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+.mensagem-vazia {
+  text-align: center;
+  padding: 40px 20px;
+  font-weight: bold;
+  color: #64748b;
+}
+
+/* Grade de clubes */
+.grade-times {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 14px;
+}
+
+.card-time {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-left-width: 5px;
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.serie-a {
+  border-left-color: #16a34a;
+}
+
+.serie-b {
+  border-left-color: #2563eb;
+}
+
+.serie-c {
+  border-left-color: #d97706;
+}
+
+.card-info h2 {
+  font-size: 1rem;
+  margin-bottom: 4px;
+}
+
+.card-info p {
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+/* Selo da divisão */
+.selo {
+  font-size: 0.75rem;
+  font-weight: bold;
+  padding: 4px 10px;
+  border-radius: 12px;
+  white-space: nowrap;
+}
+
+.selo-a {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.selo-b {
+  background-color: #dbeafe;
+  color: #1e40af;
+}
+
+.selo-c {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+/* Rodapé */
+.rodape {
+  text-align: center;
+  padding: 20px;
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+/* Modo escuro */
+body.escuro {
+  background-color: #0f172a;
+  color: #f8fafc;
+}
+
+body.escuro .banner {
+  background-color: #14532d;
+}
+
+body.escuro .painel-busca,
+body.escuro .card-time {
+  background-color: #1e293b;
+  border-color: #334155;
+}
+
+body.escuro #campo-pesquisa {
+  background-color: #0f172a;
+  border-color: #334155;
+  color: #f8fafc;
+}
+
+body.escuro .btn-filtro {
+  background-color: #0f172a;
+  color: #cbd5e1;
+  border-color: #334155;
+}
+
+body.escuro .btn-filtro.ativo {
+  background-color: #16a34a;
+  color: #ffffff;
+  border-color: #16a34a;
+}
+
+body.escuro .card-info p,
+body.escuro .contador,
+body.escuro .rodape {
+  color: #94a3b8;
+}

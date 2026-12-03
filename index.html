@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brasileirão — Times das Séries A, B e C</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="banner">
+    <div class="banner-conteudo">
+      <div class="banner-topo">
+        <span class="marca">⚽ Campeonato Brasileiro</span>
+        <button type="button" id="btn-tema" class="btn-tema" title="Alternar tema">🌙 Modo escuro</button>
+      </div>
+      <h1>Times do Futebol Brasileiro</h1>
+      <p>Consulte e pesquise os 60 clubes das Séries A, B e C do Brasil</p>
+
+      <div class="area-autor">
+        <span>Trabalho desenvolvido por:</span>
+        <strong>Luiz Eduardo da Silva Chuvas</strong>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="painel-busca">
+      <input
+        type="text"
+        id="campo-pesquisa"
+        placeholder="Pesquisar por time, estado ou sigla (ex: Remo, PA, Flamengo, SP)..."
+      >
+
+      <div class="barra-filtros">
+        <div class="botoes-serie">
+          <button type="button" class="btn-filtro ativo" data-serie="todas">Todos (60)</button>
+          <button type="button" class="btn-filtro" data-serie="A">Série A (20)</button>
+          <button type="button" class="btn-filtro" data-serie="B">Série B (20)</button>
+          <button type="button" class="btn-filtro" data-serie="C">Série C (20)</button>
+        </div>
+        <span id="contador-resultados" class="contador">Mostrando 60 de 60 times</span>
+      </div>
+    </section>
+
+    <p id="mensagem-vazia" class="mensagem-vazia" hidden>
+      Nenhum time encontrado para essa pesquisa.
+    </p>
+
+    <section class="grade-times" id="lista-times">
+      <!-- SÉRIE A -->
+      <article class="card-time serie-a" data-serie="A">
+        <div class="card-info">
+          <h2>Athletico-PR</h2>
+          <p>Paraná (PR)</p>
+        </div>
+        <span class="selo selo-a">Série A</span>
+      </article>
+
+      <article class="card-time serie-a" data-serie="A">
+        <div class="card-info">
+          <h2>Atlético-MG</h2>
+          <p>Minas Gerais (MG)</p>
+        </div>
+        <span class="selo selo-a">Série A</span>
+      </article>
+
+      <article class="card-time serie-a" data-serie="A">
+        <div class="card-info">
+          <h2>Bahia</h2>
+          <p>Bahia (BA)</p>
+        </div>
+        <span class="selo selo-a">Série A</span>
+      </article>
+
+      <article class="card-time serie-a" data-serie="A">
+        <div class="card-info">
+          <h2>Botafogo</h2>
+          <p>Rio de Janeiro (RJ)</p>
+        </div>
+        <span class="selo selo-a">Série A</span>
+      </article>
+
+      <article class="card-time serie-a" data-serie="A">
+        <div class="card-info">
+          <h2>Chapecoense</h2>
+          <p>Santa Catarina (SC)</p>
+        </div>
+        <span class="selo selo-a">Série A</span>
+      </article>
+
+      <article class="card-time serie-a" data-serie="A">
+        <div class="card-info">
+          <h2>Corinthians</h2>
+          <p>São Paulo (SP)</p>
+        </div>
+        <span class="selo selo-a">Série A</span>
+      </article>
+
+      <article class="card-time serie-a" data-serie="A">
+        <div class="card-info">
+          <h2>Coritiba</h2>
+          <p>Paraná (PR)</p>
+        </div>
+        <span class="selo selo-a">Série A</span>
+      </article>
+
+      <article class="card-time serie-a" data-serie="A">
+        <div class="card-info">
+          <h2>Cruzeiro</h2>
+          <p>Minas Gerais (MG)</p>
+        </div>
+        <span class="selo selo-a">Série A</span>
+      </article>
+
+      <article class="card-time serie-a" data-serie="A">
+        <div class="card-info">
+          <h2>Flamengo</h2>
+          <p>Rio de Janeiro (RJ)</p>
+        </div>
+        <span class="selo selo-a">Série A</span>
+      </article>
+
+      <article class="card-time serie-a" data-serie="A">
+        <div class="card-info">
+          <h2>Fluminense</h2>
+          <p>Rio de Janeiro (RJ)</p>
+        </div>
+        <span class="selo selo-a">Série A</span>
+      </article>
+
+      <article class="card-time serie-a" data-serie="A">
+        <div class="card-info">
+          <h2>Grêmio</h2>
+          <p>Rio Grande do Sul (RS)</p>
+        </div>
+        <span class="selo selo-a">Série A</span>
+      </article>
+
+      <article class="card-time serie-a" data-serie="A">
+        <div class="card-info">
+          <h2>Internacional</h2>
+          <p>Rio Grande do Sul (RS)</p>
+        </div>
+        <span class="selo selo-a">Série A</span>
+      </article>
+
+      <article class="card-time serie-a" data-serie="A">
+        <div class="card-info">
+          <h2>Mirassol</h2>
+          <p>São Paulo (SP)</p>
+        </div>
+        <span class="selo selo-a">Série A</span>
+      </article>
+
+      <article class="card-time serie-a" data-serie="A">
+        <div class="card-info">
+          <h2>Palmeiras</h2>
+          <p>São Paulo (SP)</p>
+        </div>
+        <span class="selo selo-a">Série A</span>
+      </article>
+
+      <article class="card-time serie-a" data-serie="A">
+        <div class="card-info">
+          <h2>Red Bull Bragantino</h2>
+          <p>São Paulo (SP)</p>
+        </div>
+        <span class="selo selo-a">Série A</span>
+      </article>
+
+      <article class="card-time serie-a" data-serie="A">
+        <div class="card-info">
+          <h2>Remo</h2>
+          <p>Pará (PA)</p>
+        </div>
+        <span class="selo selo-a">Série A</span>
+      </article>
+
+      <article class="card-time serie-a" data-serie="A">
+        <div class="card-info">
+          <h2>Santos</h2>
+          <p>São Paulo (SP)</p>
+        </div>
+        <span class="selo selo-a">Série A</span>
+      </article>
+
+      <article class="card-time serie-a" data-serie="A">
+        <div class="card-info">
+          <h2>São Paulo</h2>
+          <p>São Paulo (SP)</p>
+        </div>
+        <span class="selo selo-a">Série A</span>
+      </article>
+
+      <article class="card-time serie-a" data-serie="A">
+        <div class="card-info">
+          <h2>Vasco da Gama</h2>
+          <p>Rio de Janeiro (RJ)</p>
+        </div>
+        <span class="selo selo-a">Série A</span>
+      </article>
+
+      <article class="card-time serie-a" data-serie="A">
+        <div class="card-info">
+          <h2>Vitória</h2>
+          <p>Bahia (BA)</p>
+        </div>
+        <span class="selo selo-a">Série A</span>
+      </article>
+
+      <!-- SÉRIE B -->
+      <article class="card-time serie-b" data-serie="B">
+        <div class="card-info">
+          <h2>América-MG</h2>
+          <p>Minas Gerais (MG)</p>
+        </div>
+        <span class="selo selo-b">Série B</span>
+      </article>
+
+      <article class="card-time serie-b" data-serie="B">
+        <div class="card-info">
+          <h2>Athletic-MG</h2>
+          <p>Minas Gerais (MG)</p>
+        </div>
+        <span class="selo selo-b">Série B</span>
+      </article>
+
+      <article class="card-time serie-b" data-serie="B">
+        <div class="card-info">
+          <h2>Atlético-GO</h2>
+          <p>Goiás (GO)</p>
+        </div>
+        <span class="selo selo-b">Série B</span>
+      </article>
+
+      <article class="card-time serie-b" data-serie="B">
+        <div class="card-info">
+          <h2>Avaí</h2>
+          <p>Santa Catarina (SC)</p>
+        </div>
+        <span class="selo selo-b">Série B</span>
+      </article>
+
+      <article class="card-time serie-b" data-serie="B">
+        <div class="card-info">
+          <h2>Botafogo-SP</h2>
+          <p>São Paulo (SP)</p>
+        </div>
+        <span class="selo selo-b">Série B</span>
+      </article>
+
+      <article class="card-time serie-b" data-serie="B">
+        <div class="card-info">
+          <h2>Ceará</h2>
+          <p>Ceará (CE)</p>
+        </div>
+        <span class="selo selo-b">Série B</span>
+      </article>
+
+      <article class="card-time serie-b" data-serie="B">
+        <div class="card-info">
+          <h2>CRB</h2>
+          <p>Alagoas (AL)</p>
+        </div>
+        <span class="selo selo-b">Série B</span>
+      </article>
+
+      <article class="card-time serie-b" data-serie="B">
+        <div class="card-info">
+          <h2>Criciúma</h2>
+          <p>Santa Catarina (SC)</p>
+        </div>
+        <span class="selo selo-b">Série B</span>
+      </article>
+
+      <article class="card-time serie-b" data-serie="B">
+        <div class="card-info">
+          <h2>Cuiabá</h2>
+          <p>Mato Grosso (MT)</p>
+        </div>
+        <span class="selo selo-b">Série B</span>
+      </article>
+
+      <article class="card-time serie-b" data-serie="B">
+        <div class="card-info">
+          <h2>Fortaleza</h2>
+          <p>Ceará (CE)</p>
+        </div>
+        <span class="selo selo-b">Série B</span>
+      </article>
+
+      <article class="card-time serie-b" data-serie="B">
+        <div class="card-info">
+          <h2>Goiás</h2>
+          <p>Goiás (GO)</p>
+        </div>
+        <span class="selo selo-b">Série B</span>
+      </article>
+
+      <article class="card-time serie-b" data-serie="B">
+        <div class="card-info">
+          <h2>Juventude</h2>
+          <p>Rio Grande do Sul (RS)</p>
+        </div>
+        <span class="selo selo-b">Série B</span>
+      </article>
+
+      <article class="card-time serie-b" data-serie="B">
+        <div class="card-info">
+          <h2>Londrina</h2>
+          <p>Paraná (PR)</p>
+        </div>
+        <span class="selo selo-b">Série B</span>
+      </article>
+
+      <article class="card-time serie-b" data-serie="B">
+        <div class="card-info">
+          <h2>Náutico</h2>
+          <p>Pernambuco (PE)</p>
+        </div>
+        <span class="selo selo-b">Série B</span>
+      </article>
+
+      <article class="card-time serie-b" data-serie="B">
+        <div class="card-info">
+          <h2>Novorizontino</h2>
+          <p>São Paulo (SP)</p>
+        </div>
+        <span class="selo selo-b">Série B</span>
+      </article>
+
+      <article class="card-time serie-b" data-serie="B">
+        <div class="card-info">
+          <h2>Operário-PR</h2>
+          <p>Paraná (PR)</p>
+        </div>
+        <span class="selo selo-b">Série B</span>
+      </article>
+
+      <article class="card-time serie-b" data-serie="B">
+        <div class="card-info">
+          <h2>Ponte Preta</h2>
+          <p>São Paulo (SP)</p>
+        </div>
+        <span class="selo selo-b">Série B</span>
+      </article>
+
+      <article class="card-time serie-b" data-serie="B">
+        <div class="card-info">
+          <h2>São Bernardo</h2>
+          <p>São Paulo (SP)</p>
+        </div>
+        <span class="selo selo-b">Série B</span>
+      </article>
+
+      <article class="card-time serie-b" data-serie="B">
+        <div class="card-info">
+          <h2>Sport</h2>
+          <p>Pernambuco (PE)</p>
+        </div>
+        <span class="selo selo-b">Série B</span>
+      </article>
+
+      <article class="card-time serie-b" data-serie="B">
+        <div class="card-info">
+          <h2>Vila Nova</h2>
+          <p>Goiás (GO)</p>
+        </div>
+        <span class="selo selo-b">Série B</span>
+      </article>
+
+      <!-- SÉRIE C -->
+      <article class="card-time serie-c" data-serie="C">
+        <div class="card-info">
+          <h2>Amazonas</h2>
+          <p>Amazonas (AM)</p>
+        </div>
+        <span class="selo selo-c">Série C</span>
+      </article>
+
+      <article class="card-time serie-c" data-serie="C">
+        <div class="card-info">
+          <h2>Anápolis</h2>
+          <p>Goiás (GO)</p>
+        </div>
+        <span class="selo selo-c">Série C</span>
+      </article>
+
+      <article class="card-time serie-c" data-serie="C">
+        <div class="card-info">
+          <h2>Barra-SC</h2>
+          <p>Santa Catarina (SC)</p>
+        </div>
+        <span class="selo selo-c">Série C</span>
+      </article>
+
+      <article class="card-time serie-c" data-serie="C">
+        <div class="card-info">
+          <h2>Botafogo-PB</h2>
+          <p>Paraíba (PB)</p>
+        </div>
+        <span class="selo selo-c">Série C</span>
+      </article>
+
+      <article class="card-time serie-c" data-serie="C">
+        <div class="card-info">
+          <h2>Brusque</h2>
+          <p>Santa Catarina (SC)</p>
+        </div>
+        <span class="selo selo-c">Série C</span>
+      </article>
+
+      <article class="card-time serie-c" data-serie="C">
+        <div class="card-info">
+          <h2>Caxias</h2>
+          <p>Rio Grande do Sul (RS)</p>
+        </div>
+        <span class="selo selo-c">Série C</span>
+      </article>
+
+      <article class="card-time serie-c" data-serie="C">
+        <div class="card-info">
+          <h2>Confiança</h2>
+          <p>Sergipe (SE)</p>
+        </div>
+        <span class="selo selo-c">Série C</span>
+      </article>
+
+      <article class="card-time serie-c" data-serie="C">
+        <div class="card-info">
+          <h2>Ferroviária</h2>
+          <p>São Paulo (SP)</p>
+        </div>
+        <span class="selo selo-c">Série C</span>
+      </article>
+
+      <article class="card-time serie-c" data-serie="C">
+        <div class="card-info">
+          <h2>Figueirense</h2>
+          <p>Santa Catarina (SC)</p>
+        </div>
+        <span class="selo selo-c">Série C</span>
+      </article>
+
+      <article class="card-time serie-c" data-serie="C">
+        <div class="card-info">
+          <h2>Floresta</h2>
+          <p>Ceará (CE)</p>
+        </div>
+        <span class="selo selo-c">Série C</span>
+      </article>
+
+      <article class="card-time serie-c" data-serie="C">
+        <div class="card-info">
+          <h2>Guarani</h2>
+          <p>São Paulo (SP)</p>
+        </div>
+        <span class="selo selo-c">Série C</span>
+      </article>
+
+      <article class="card-time serie-c" data-serie="C">
+        <div class="card-info">
+          <h2>Inter de Limeira</h2>
+          <p>São Paulo (SP)</p>
+        </div>
+        <span class="selo selo-c">Série C</span>
+      </article>
+
+      <article class="card-time serie-c" data-serie="C">
+        <div class="card-info">
+          <h2>Itabaiana</h2>
+          <p>Sergipe (SE)</p>
+        </div>
+        <span class="selo selo-c">Série C</span>
+      </article>
+
+      <article class="card-time serie-c" data-serie="C">
+        <div class="card-info">
+          <h2>Ituano</h2>
+          <p>São Paulo (SP)</p>
+        </div>
+        <span class="selo selo-c">Série C</span>
+      </article>
+
+      <article class="card-time serie-c" data-serie="C">
+        <div class="card-info">
+          <h2>Maranhão</h2>
+          <p>Maranhão (MA)</p>
+        </div>
+        <span class="selo selo-c">Série C</span>
+      </article>
+
+      <article class="card-time serie-c" data-serie="C">
+        <div class="card-info">
+          <h2>Maringá</h2>
+          <p>Paraná (PR)</p>
+        </div>
+        <span class="selo selo-c">Série C</span>
+      </article>
+
+      <article class="card-time serie-c" data-serie="C">
+        <div class="card-info">
+          <h2>Paysandu</h2>
+          <p>Pará (PA)</p>
+        </div>
+        <span class="selo selo-c">Série C</span>
+      </article>
+
+      <article class="card-time serie-c" data-serie="C">
+        <div class="card-info">
+          <h2>Santa Cruz</h2>
+          <p>Pernambuco (PE)</p>
+        </div>
+        <span class="selo selo-c">Série C</span>
+      </article>
+
+      <article class="card-time serie-c" data-serie="C">
+        <div class="card-info">
+          <h2>Volta Redonda</h2>
+          <p>Rio de Janeiro (RJ)</p>
+        </div>
+        <span class="selo selo-c">Série C</span>
+      </article>
+
+      <article class="card-time serie-c" data-serie="C">
+        <div class="card-info">
+          <h2>Ypiranga-RS</h2>
+          <p>Rio Grande do Sul (RS)</p>
+        </div>
+        <span class="selo selo-c">Série C</span>
+      </article>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p><strong>Luiz Eduardo da Silva Chuvas</strong> — Catálogo de Clubes do Futebol Brasileiro (Séries A, B e C)</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
